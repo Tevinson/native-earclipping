@@ -9,6 +9,11 @@ This repository implements **Ear Clipping** triangulation for **simple polygons*
 - An interactive visualization demo using **SFML 3.0.2** (step-by-step and autoplay)
 - Source code comments written in **Simplified Chinese**
 
+<div align="center">    
+<img src="./ECVisualizer.gif" width="480px" />
+</div>
+
+
 > Note: This project is intended for learning/teaching, with emphasis on correctness, robustness, reproducible experiments, and visualization.
 
 ## Quick Start
