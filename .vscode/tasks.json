@@ -1,0 +1,87 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build:main",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "src/main.cpp",
+        "src/alg/geometry.cpp",
+        "src/alg/polygon.cpp",
+        "src/alg/ear-clipping.cpp",
+        "src/util/dataset_io.cpp",
+        "-o",
+        "build/main.exe",
+        "-Isfml/include",
+        "-Lsfml/lib",
+        "-lsfml-graphics",
+        "-lsfml-window",
+        "-lsfml-system"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "build:cli",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "src/cli.cpp",
+        "src/alg/geometry.cpp",
+        "src/alg/polygon.cpp",
+        "src/alg/ear-clipping.cpp",
+        "src/util/dataset_io.cpp",
+        "-o",
+        "build/cli.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "build:dataset_gen",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "src/util/dataset_gen.cpp",
+        "src/util/dataset_io.cpp",
+        "-o",
+        "build/dataset_gen.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "build:benchmark",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "src/benchmark.cpp",
+        "src/alg/geometry.cpp",
+        "src/alg/polygon.cpp",
+        "src/alg/ear-clipping.cpp",
+        "src/util/dataset_io.cpp",
+        "-o",
+        "build/benchmark.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    },
+  ]
+}

@@ -1,0 +1,23 @@
+# Build outputs
+build/
+
+# Common binary artifacts
+*.exe
+*.dll
+*.a
+*.o
+*.obj
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# VS Code (keep only shareable tasks)
+.vscode/*
+!.vscode/tasks.json
+
+# Extra documentation
+.document/
+
+# Third-party dependencies
+sfml/
